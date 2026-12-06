@@ -156,7 +156,7 @@ input[type="range"] {
 }
 
 .ok-input {
-  width: 100px;
+  width: 80px;
   height: 28px;
   border: 1px solid #bbb;
   font-size: 13px;
@@ -188,21 +188,11 @@ select {
   border-radius: 4px;
 }
 
-.btn-sysfont {
-  background: #666;
-  color: #fff;
-  border: none;
-  padding: 3px 8px;
-  font-size: 10px;
-  cursor: pointer;
-  border-radius: 3px;
-}
-
 /* 印刷用設定 */
 @media print {
-  @page { 
+  @page {
     size: auto; /* JSで動的に設定 */
-    margin: 0; 
+    margin: 0;
   }
   body { background: white; }
   #toolbar { display: none !important; }
